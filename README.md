@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ DineDesk – Restaurant Ordering Platform
 
-## Getting Started
+**A modern restaurant ordering and management platform built with Next.js and Tailwind CSS.**
 
-First, run the development server:
+DineDesk is a web-based restaurant ordering application designed to simplify the food ordering experience. Customers can explore food menus, search dishes, filter by categories, add items to their cart, and view their order total through a clean and responsive interface.
+
+## 🚀 Features
+
+- **Modern Homepage:** Attractive restaurant landing page.
+- **Digital Menu:** Browse available food items with images, prices, and ratings.
+- **Food Search:** Search for dishes by name.
+- **Category Filtering:** Filter dishes by Burgers, Pizza, Pasta, Sides, and Desserts.
+- **Shopping Cart:** Add food items and track quantities.
+- **Price Calculation:** Automatically calculate the cart total.
+- **Responsive Design:** User-friendly interface across different screen sizes.
+- **Restaurant Information:** Dedicated section highlighting restaurant services.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React-based web framework |
+| React.js | User interface development |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling and responsive design |
+| Lucide React | Icons |
+| Node.js | Development environment |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+dinedesk/
+├── public/
+├── src/
+│   └── app/
+│       ├── page.tsx
+│       ├── layout.tsx
+│       └── globals.css
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Vedantwadibhasme/CodSoft_DineDesk.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd CodSoft_DineDesk
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🖥️ Application Workflow
 
-## Learn More
+1. Open the DineDesk homepage.
+2. Explore the restaurant's digital food menu.
+3. Search for your favourite dishes.
+4. Select a food category to filter menu items.
+5. Add dishes to the shopping cart.
+6. View the number of selected items and total price.
+7. Proceed using the Place Order button.
 
-To learn more about Next.js, take a look at the following resources:
+## 🔮 Future Enhancements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Customer registration and login.
+- Database integration using PostgreSQL.
+- Online payment gateway integration.
+- Table reservation management.
+- Real-time order tracking.
+- Kitchen dashboard for restaurant staff.
+- Admin dashboard for menu and order management.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎯 Project Objective
 
-## Deploy on Vercel
+The objective of DineDesk is to demonstrate how a digital restaurant ordering platform can improve the traditional food ordering process through an accessible, responsive, and easy-to-use web application.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👨‍💻 Developer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Vedant Wadibhasme**
+
+B.Tech – Electronics and Computer Science Engineering
+
+**Internship:** CodSoft
+
+**Project:** Task 2 – Restaurant Ordering Platform
+
+## 📄 License
+
+This project is developed for educational and internship purposes.
